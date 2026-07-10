@@ -120,7 +120,7 @@ The fastest way to get started! One command to run the entire stack.
 **Steps:**
 ```bash
 # 1. Clone repository
-git clone https://github.com/VishwasJ05/MiniRagCloud
+git clone https://github.com/ansh-codes11/MiniRagCloud.git
 cd mini-RAG
 
 # 2. Setup environment
@@ -150,7 +150,7 @@ docker-compose up --build
 
 ```bash
 # Clone repository
-git clone https://github.com/VishwasJ05/MiniRagCloud
+git clone https://github.com/ansh-codes11/MiniRagCloud.git
 cd mini-RAG
 
 # Create virtual environment
